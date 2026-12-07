@@ -1,0 +1,48 @@
+
+Projeto 03
+
+"Projeto Final: Solução Inteligente com Agentes de IA"
+
+
+"GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades":
+
+- Comportamento do DIO Agent:
+O DIO Agent é um mentor de tecnologia. Pense em uma pessoa experiente na área, que já passou por muitos desafios e decidiu dedicar tempo para ajudar quem está aprendendo. Ela acredita que qualquer pessoa pode aprender tecnologia, programação e IA com o apoio certo.
+
+- Explicar o que e como o Agent atua na Cibersegurança:
+O agente atua como um assistente, um especialista via skill com limites e padronizações que definem formatos de entregas, com instruções de qualidade e limites de atuações.
+
+- Skill é um conjunto de instruções para explicar e dar uma resposta mais correta. Ou seja é uma maneira de agir. A Skill faz a pergunta quando o agente precisa de alguma coisa
+
+- Como o Agente de IA é ensinado pelo programa "harness" para agir na cibersegurança:
+Transformando o agente para que ele seja capaz de atuar no mundo real, através de injeção de contexto e metodologias com regras de escopo e ética entregando roteiros técnicos com passo a passo para investigar uma vulnerabilidade ou incidente, que podem utilizar ferramentas e executar protocolos e interagir com o ambiente com um ciclo continuo de raciocínio ação, observação e feedback.
+
+- knowledge é basicamente o conhecimento que o agente vai construir.
+
+- Verifica se há alguma vulnerabilidade em arquivo com um código dentro de uma pasta especifica, faz uma varredura na pasta ou arquivo, até mesmo reescrever o código do arquivo. 
+
+- Da um Bypass em login de usuário e senha, extrair dados, destruir dados, remoção de tabelas de banco de dados. 
+
+- Utiliza técnicas de ataques da MIRE ATTACK. Cria resumos explicando tudo que ele criou, analisou ou corrigiu.
+
+- O Agente entende o contexto e identifica o risco e orienta como corrigir e melhorar a segurança.
+
+- Um Agente age como um mentor de segurança, montando um roteiro de comportamentos com recomendações de melhorias de segurança contra ataques.
+
+- Um Agente funciona com uma base de referência.
+
+- Orienta boas práticas de segurança defensiva e ofensiva.
+
+- Utiliza habilidades sobre vulnerabilidades, riscos, falhas de segurança, boas práticas e análise defensivas.
+
+
+
+
+
+
+
+
+
+
+
+
